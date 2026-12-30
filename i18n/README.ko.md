@@ -32,13 +32,13 @@
 
 **Claude Code (권장 — 마켓플레이스를 통해 자동 업데이트):**
 ```
-/plugin marketplace add mvanhorn/last30days-skill
+/plugin marketplace add wprzechrzta/last30days-skill
 /plugin install last30days
 ```
 
 **Codex, Cursor, Copilot, Gemini CLI 등 50개 이상의 [Agent Skills](https://agentskills.io) 호스트:**
 ```
-npx skills add mvanhorn/last30days-skill -g
+npx skills add wprzechrzta/last30days-skill -g
 ```
 (`-g`를 붙이면 사용자 단위로 전역 설치되어 모든 프로젝트에서 쓸 수 있습니다. 프로젝트 단위로만 설치하려면 빼세요.)
 
@@ -166,10 +166,10 @@ v4는 기업이 발표하기 전에 무엇을 준비하는지 읽어 내고, 리
 
 | 환경 | 설치 | 업데이트 |
 |---------|---------|---------|
-| **Claude Code** (권장) | `/plugin marketplace add mvanhorn/last30days-skill` | 마켓플레이스에서 자동 업데이트, 또는 `claude plugin update last30days@last30days-skill` |
-| **Grok** (xAI Build CLI) | `grok plugin marketplace add mvanhorn/last30days-skill` 다음 `grok plugin install last30days` | `grok plugin update last30days` |
+| **Claude Code** (권장) | `/plugin marketplace add wprzechrzta/last30days-skill` | 마켓플레이스에서 자동 업데이트, 또는 `claude plugin update last30days@last30days-skill` |
+| **Grok** (xAI Build CLI) | `grok plugin marketplace add wprzechrzta/last30days-skill` 다음 `grok plugin install last30days` | `grok plugin update last30days` |
 | **Grok Bot** | [Grok Bot 마켓플레이스에서 추가](https://x.ai/bot/marketplace/bots/last30days) | 마켓플레이스에서 관리 |
-| **Codex, Cursor, Copilot, Gemini CLI 등 50개 이상의 [Agent Skills](https://agentskills.io) 호스트** | `npx skills add mvanhorn/last30days-skill -g` | `npx skills update last30days -g` |
+| **Codex, Cursor, Copilot, Gemini CLI 등 50개 이상의 [Agent Skills](https://agentskills.io) 호스트** | `npx skills add wprzechrzta/last30days-skill -g` | `npx skills update last30days -g` |
 | **claude.ai** (웹) | [`last30days.skill` 다운로드](https://github.com/mvanhorn/last30days-skill/releases/latest/download/last30days.skill) 후 claude.ai > Customize > Skills > + > Create skill > Upload a skill에서 업로드 | 다시 다운로드해서 다시 업로드 |
 | **Claude Desktop** | [플랫폼에 맞는 `.mcpb` 다운로드](https://github.com/mvanhorn/last30days-skill/releases/latest) 후 Settings > Extensions로 드래그 | 다시 다운로드해서 새 번들을 드래그 |
 | **OpenClaw** | `clawhub install last30days-official` | `clawhub update last30days-official` |
@@ -179,7 +179,7 @@ v4는 기업이 발표하기 전에 무엇을 준비하는지 읽어 내고, 리
 ### Claude Code (권장)
 
 ```
-/plugin marketplace add mvanhorn/last30days-skill
+/plugin marketplace add wprzechrzta/last30days-skill
 ```
 
 Claude Code 마켓플레이스가 업데이트를 알아서 처리해 주기 때문에 이 방법을 권장합니다. 플러그인 캐시는 버전별로 관리되며 새 릴리스가 나오면 자동으로 갱신됩니다. 바로 업데이트를 확인하려면 `claude plugin update last30days@last30days-skill`을 실행하세요.
@@ -187,7 +187,7 @@ Claude Code 마켓플레이스가 업데이트를 알아서 처리해 주기 때
 Claude Code에서 agent-skills 설치 방식을 쓰고 싶다면 그것도 지원합니다:
 
 ```
-npx skills add mvanhorn/last30days-skill -g -a claude-code
+npx skills add wprzechrzta/last30days-skill -g -a claude-code
 ```
 
 ### 바로 써 보기 링크
@@ -201,13 +201,13 @@ npx skills add mvanhorn/last30days-skill -g -a claude-code
 [Grok Build](https://docs.x.ai/build/features/skills-plugins-marketplaces) (`grok`)는 last30days를 네이티브 플러그인으로 설치합니다. 직접 설치하면 이 저장소의 최신 상태를 그대로 따라갑니다:
 
 ```bash
-grok plugin install mvanhorn/last30days-skill
+grok plugin install wprzechrzta/last30days-skill
 ```
 
 또는 이 저장소를 마켓플레이스 소스로 추가한 뒤 플러그인 이름으로 설치합니다:
 
 ```bash
-grok plugin marketplace add mvanhorn/last30days-skill
+grok plugin marketplace add wprzechrzta/last30days-skill
 grok plugin install last30days
 ```
 
@@ -218,7 +218,7 @@ grok plugin install last30days
 오픈 소스 [Agent Skills](https://agentskills.io) CLI로 설치합니다. `codex`, `cursor`, `github-copilot`, `gemini-cli`, `claude-code`, `windsurf`, `cline`, `continue`, `roo`, `aider-desk`, `opencode`, `goose` 등 50개 이상의 에이전트 도구를 지원합니다(전체 목록은 [vercel-labs/skills 저장소](https://github.com/vercel-labs/skills) 참고).
 
 ```bash
-npx skills add mvanhorn/last30days-skill -g
+npx skills add wprzechrzta/last30days-skill -g
 ```
 
 `-g`(전역) 플래그를 붙이면 사용자 디렉터리에 설치되어 모든 프로젝트에서 스킬을 쓸 수 있습니다. `-g`가 없으면 `npx skills`는 프로젝트 안의 `./.skills/`에 설치합니다(저장소와 함께 커밋됨). 무엇이든 조사하는 도구이니 전역 설치를 권장합니다.
@@ -228,10 +228,10 @@ Codex 데스크톱처럼 폴더 단위로 동작하는 호스트에서는 Git �
 기본적으로는 `npx skills`가 감지한 에이전트 도구에 설치됩니다. 특정 도구를 하나 또는 여러 개 지정하려면:
 
 ```bash
-npx skills add mvanhorn/last30days-skill -g -a codex
-npx skills add mvanhorn/last30days-skill -g -a cursor
-npx skills add mvanhorn/last30days-skill -g -a gemini-cli
-npx skills add mvanhorn/last30days-skill -g -a codex -a cursor
+npx skills add wprzechrzta/last30days-skill -g -a codex
+npx skills add wprzechrzta/last30days-skill -g -a cursor
+npx skills add wprzechrzta/last30days-skill -g -a gemini-cli
+npx skills add wprzechrzta/last30days-skill -g -a codex -a cursor
 ```
 
 나중에 업데이트하려면:
@@ -250,7 +250,7 @@ npx skills update -g
 
 ### DeepSeek Harness
 
-[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH)는 `~/.agents/skills`(설정되어 있으면 `$DSH_AGENTS_HOME/skills`)에서 스킬을 불러옵니다. 위에서 설명한 전역 설치 `npx skills add mvanhorn/last30days-skill -g`가 last30days를 바로 그 위치에 설치하므로, DSH는 추가 설정 없이 스킬을 인식합니다. 설치 후 DSH를 재시작하세요.
+[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH)는 `~/.agents/skills`(설정되어 있으면 `$DSH_AGENTS_HOME/skills`)에서 스킬을 불러옵니다. 위에서 설명한 전역 설치 `npx skills add wprzechrzta/last30days-skill -g`가 last30days를 바로 그 위치에 설치하므로, DSH는 추가 설정 없이 스킬을 인식합니다. 설치 후 DSH를 재시작하세요.
 
 ### claude.ai (웹)
 
@@ -293,7 +293,7 @@ last30days가 의존하거나 공식적으로 추천하는 도구는 아닙니�
 ### 수동 설치 (개발자용)
 
 ```bash
-git clone https://github.com/mvanhorn/last30days-skill.git
+git clone https://github.com/wprzechrzta/last30days-skill.git
 ln -s "$(pwd)/last30days-skill/skills/last30days" ~/.claude/skills/last30days
 ```
 

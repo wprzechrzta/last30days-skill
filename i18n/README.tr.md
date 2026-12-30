@@ -32,13 +32,13 @@ Bu README güncel v5 işlem hattını anlatır. En güncel komut ve kurulum davr
 
 **Claude Code (önerilen — pazar yeri üzerinden otomatik güncellenir):**
 ```
-/plugin marketplace add mvanhorn/last30days-skill
+/plugin marketplace add wprzechrzta/last30days-skill
 /plugin install last30days
 ```
 
 **Codex, Cursor, Copilot, Gemini CLI veya 50'den fazla [Agent Skills](https://agentskills.io) ortamından biri:**
 ```
-npx skills add mvanhorn/last30days-skill -g
+npx skills add wprzechrzta/last30days-skill -g
 ```
 (`-g`, kullanıcı hesabınıza genel olarak kurar ve tüm projelerde kullanılmasını sağlar. Projeyle sınırlamak için kaldırın.)
 
@@ -166,10 +166,10 @@ Bu README güncel kaynak ağacını anlatır; kurulu sürümünüz farklı olabi
 
 | Ortam | Kurulum | Güncellemeler |
 |---------|---------|---------|
-| **Claude Code** (önerilen) | `/plugin marketplace add mvanhorn/last30days-skill` | Pazar yerinden otomatik veya `claude plugin update last30days@last30days-skill` |
-| **Grok** (xAI Build CLI) | `grok plugin marketplace add mvanhorn/last30days-skill`, ardından `grok plugin install last30days` | `grok plugin update last30days` |
+| **Claude Code** (önerilen) | `/plugin marketplace add wprzechrzta/last30days-skill` | Pazar yerinden otomatik veya `claude plugin update last30days@last30days-skill` |
+| **Grok** (xAI Build CLI) | `grok plugin marketplace add wprzechrzta/last30days-skill`, ardından `grok plugin install last30days` | `grok plugin update last30days` |
 | **Grok Bot** | [Grok Bot pazar yerinden ekleyin](https://x.ai/bot/marketplace/bots/last30days) | Pazar yeri yönetir |
-| **Codex, Cursor, Copilot, Gemini CLI veya 50'den fazla [Agent Skills](https://agentskills.io) ortamından biri** | `npx skills add mvanhorn/last30days-skill -g` | `npx skills update last30days -g` |
+| **Codex, Cursor, Copilot, Gemini CLI veya 50'den fazla [Agent Skills](https://agentskills.io) ortamından biri** | `npx skills add wprzechrzta/last30days-skill -g` | `npx skills update last30days -g` |
 | **claude.ai** (web) | [`last30days.skill` indirin](https://github.com/mvanhorn/last30days-skill/releases/latest/download/last30days.skill) ve claude.ai > Customize > Skills > + > Create skill > Upload a skill yoluyla yükleyin | Tekrar indirip yükleyin |
 | **Claude Desktop** | [Platformunuzun `.mcpb` dosyasını indirin](https://github.com/mvanhorn/last30days-skill/releases/latest) ve Settings > Extensions alanına sürükleyin | Yeni paketi indirip sürükleyin |
 | **OpenClaw** | `clawhub install last30days-official` | `clawhub update last30days-official` |
@@ -179,7 +179,7 @@ Proje ekibi henüz [**ChatGPT Work**](../CONFIGURATION.md#chatgpt-work) için bi
 ### Claude Code (önerilen)
 
 ```
-/plugin marketplace add mvanhorn/last30days-skill
+/plugin marketplace add wprzechrzta/last30days-skill
 ```
 
 Claude Code pazar yeri güncellemeleri yönettiği için önerilir: eklenti önbelleği sürümlüdür ve yeni sürüm çıktığında otomatik yenilenir. Kontrolü zorlamak için `claude plugin update last30days@last30days-skill` çalıştırın.
@@ -187,7 +187,7 @@ Claude Code pazar yeri güncellemeleri yönettiği için önerilir: eklenti önb
 Claude Code'da agent-skills kurulum yolunu tercih ederseniz bu da desteklenir:
 
 ```
-npx skills add mvanhorn/last30days-skill -g -a claude-code
+npx skills add wprzechrzta/last30days-skill -g -a claude-code
 ```
 
 ### Hızlı deneme bağlantısı
@@ -201,13 +201,13 @@ Yerel eklenti ve `npx skills` kurulumu birlikte bulunabilir. Ancak Claude Code k
 [Grok Build](https://docs.x.ai/build/features/skills-plugins-marketplaces) (`grok`), last30days'i yerel eklenti olarak kurar. Doğrudan kurulum depoyu takip eder:
 
 ```bash
-grok plugin install mvanhorn/last30days-skill
+grok plugin install wprzechrzta/last30days-skill
 ```
 
 Depoyu pazar yeri kaynağı olarak ekleyip eklenti adıyla da kurabilirsiniz:
 
 ```bash
-grok plugin marketplace add mvanhorn/last30days-skill
+grok plugin marketplace add wprzechrzta/last30days-skill
 grok plugin install last30days
 ```
 
@@ -218,7 +218,7 @@ Kurulum onayını atlamak için `--trust` ekleyin. `grok plugin update last30day
 Açık [Agent Skills](https://agentskills.io) CLI ile kurun. `codex`, `cursor`, `github-copilot`, `gemini-cli`, `claude-code`, `windsurf`, `cline`, `continue`, `roo`, `aider-desk`, `opencode`, `goose` ve 50'den fazla ortamı destekler. Tam liste [vercel-labs/skills deposundadır](https://github.com/vercel-labs/skills).
 
 ```bash
-npx skills add mvanhorn/last30days-skill -g
+npx skills add wprzechrzta/last30days-skill -g
 ```
 
 `-g` (genel) seçeneği kullanıcı dizininize kurar; beceri tüm projelerde kullanılabilir. Seçenek olmadan `npx skills`, depoyla commit edilen `./.skills/` altına projeye özel kurar. Genel amaçlı araştırma için genel kurulum uygundur.
@@ -228,10 +228,10 @@ Codex masaüstü ve klasör modlu diğer ortamlar Git depolarının yanında nor
 Varsayılan olarak `npx skills` hangi ortamı algılarsa ona kurar. Belirli bir veya birden fazla ortam için:
 
 ```bash
-npx skills add mvanhorn/last30days-skill -g -a codex
-npx skills add mvanhorn/last30days-skill -g -a cursor
-npx skills add mvanhorn/last30days-skill -g -a gemini-cli
-npx skills add mvanhorn/last30days-skill -g -a codex -a cursor
+npx skills add wprzechrzta/last30days-skill -g -a codex
+npx skills add wprzechrzta/last30days-skill -g -a cursor
+npx skills add wprzechrzta/last30days-skill -g -a gemini-cli
+npx skills add wprzechrzta/last30days-skill -g -a codex -a cursor
 ```
 
 Daha sonra güncellemek için:
@@ -250,7 +250,7 @@ Listelemek ve kaldırmak için `npx skills list -g` ve `npx skills remove last30
 
 ### DeepSeek Harness
 
-[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH), skill'leri `~/.agents/skills` dizininden (ayarlıysa `$DSH_AGENTS_HOME/skills`) yükler. `npx skills add mvanhorn/last30days-skill -g` ile yapılan global kurulum last30days'i tam olarak buraya koyar, bu yüzden DSH onu ek bir ayar gerekmeden bulur. Kurulumdan sonra DSH'yi yeniden başlatın.
+[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH), skill'leri `~/.agents/skills` dizininden (ayarlıysa `$DSH_AGENTS_HOME/skills`) yükler. `npx skills add wprzechrzta/last30days-skill -g` ile yapılan global kurulum last30days'i tam olarak buraya koyar, bu yüzden DSH onu ek bir ayar gerekmeden bulur. Kurulumdan sonra DSH'yi yeniden başlatın.
 
 ### claude.ai (web)
 
@@ -293,7 +293,7 @@ bir yardımcı olarak listelenir; last30days bağımlılığı veya tavsiyesi de
 ### Elle kurulum (geliştirici)
 
 ```bash
-git clone https://github.com/mvanhorn/last30days-skill.git
+git clone https://github.com/wprzechrzta/last30days-skill.git
 ln -s "$(pwd)/last30days-skill/skills/last30days" ~/.claude/skills/last30days
 ```
 

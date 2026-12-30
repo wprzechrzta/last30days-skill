@@ -32,13 +32,13 @@ Este README documenta el pipeline v5 actual. La especificación de ejecución de
 
 **Claude Code (recomendado — actualizaciones automáticas vía marketplace):**
 ```
-/plugin marketplace add mvanhorn/last30days-skill
+/plugin marketplace add wprzechrzta/last30days-skill
 /plugin install last30days
 ```
 
 **Codex, Cursor, Copilot, Gemini CLI, o cualquiera de los 50+ hosts de [Agent Skills](https://agentskills.io):**
 ```
-npx skills add mvanhorn/last30days-skill -g
+npx skills add wprzechrzta/last30days-skill -g
 ```
 (`-g` instala de forma global para tu usuario, así que la tienes disponible en todos tus proyectos. Omite ese flag si prefieres limitar la instalación a un proyecto.)
 
@@ -166,10 +166,10 @@ Este README describe el código fuente actual; tu versión instalada puede ser d
 
 | Entorno | Instalación | Actualizaciones |
 |---------|---------|---------|
-| **Claude Code** (recomendado) | `/plugin marketplace add mvanhorn/last30days-skill` | Automáticas vía marketplace, o `claude plugin update last30days@last30days-skill` |
-| **Grok** (xAI Build CLI) | `grok plugin marketplace add mvanhorn/last30days-skill` y después `grok plugin install last30days` | `grok plugin update last30days` |
+| **Claude Code** (recomendado) | `/plugin marketplace add wprzechrzta/last30days-skill` | Automáticas vía marketplace, o `claude plugin update last30days@last30days-skill` |
+| **Grok** (xAI Build CLI) | `grok plugin marketplace add wprzechrzta/last30days-skill` y después `grok plugin install last30days` | `grok plugin update last30days` |
 | **Grok Bot** | [Añádelo desde el marketplace de Grok Bot](https://x.ai/bot/marketplace/bots/last30days) | Lo gestiona el marketplace |
-| **Codex, Cursor, Copilot, Gemini CLI, o cualquiera de los 50+ hosts de [Agent Skills](https://agentskills.io)** | `npx skills add mvanhorn/last30days-skill -g` | `npx skills update last30days -g` |
+| **Codex, Cursor, Copilot, Gemini CLI, o cualquiera de los 50+ hosts de [Agent Skills](https://agentskills.io)** | `npx skills add wprzechrzta/last30days-skill -g` | `npx skills update last30days -g` |
 | **claude.ai** (web) | [Descarga `last30days.skill`](https://github.com/mvanhorn/last30days-skill/releases/latest/download/last30days.skill) y súbelo desde claude.ai > Customize > Skills > + > Create skill > Upload a skill | Volver a descargar y volver a subir |
 | **Claude Desktop** | [Descarga el `.mcpb` de tu plataforma](https://github.com/mvanhorn/last30days-skill/releases/latest) y arrástralo a Settings > Extensions | Volver a descargar y arrastrar el nuevo paquete |
 | **OpenClaw** | `clawhub install last30days-official` | `clawhub update last30days-official` |
@@ -179,7 +179,7 @@ El equipo del proyecto aún no ha verificado ningún método de instalación en 
 ### Claude Code (recomendado)
 
 ```
-/plugin marketplace add mvanhorn/last30days-skill
+/plugin marketplace add wprzechrzta/last30days-skill
 ```
 
 Es la opción recomendada porque el marketplace de Claude Code se encarga de las actualizaciones por ti: la caché del plugin está versionada y se refresca sola cuando se publica una versión nueva. Ejecuta `claude plugin update last30days@last30days-skill` para forzar una comprobación.
@@ -187,7 +187,7 @@ Es la opción recomendada porque el marketplace de Claude Code se encarga de las
 Si prefieres usar la vía de instalación de Agent Skills en Claude Code, también está soportada:
 
 ```
-npx skills add mvanhorn/last30days-skill -g -a claude-code
+npx skills add wprzechrzta/last30days-skill -g -a claude-code
 ```
 
 ### Enlace de prueba rápida
@@ -201,13 +201,13 @@ El plugin nativo y la instalación con `npx skills` pueden convivir. Ojo: Claude
 [Grok Build](https://docs.x.ai/build/features/skills-plugins-marketplaces) (`grok`) instala last30days como plugin nativo. La instalación directa sigue el repositorio:
 
 ```bash
-grok plugin install mvanhorn/last30days-skill
+grok plugin install wprzechrzta/last30days-skill
 ```
 
 O añade este repositorio como fuente de marketplace y luego instálalo por nombre de plugin:
 
 ```bash
-grok plugin marketplace add mvanhorn/last30days-skill
+grok plugin marketplace add wprzechrzta/last30days-skill
 grok plugin install last30days
 ```
 
@@ -218,7 +218,7 @@ Añade `--trust` para saltarte la confirmación de instalación. Actualiza con `
 Instálalo con la CLI abierta de [Agent Skills](https://agentskills.io): soporta 50+ hosts, entre ellos `codex`, `cursor`, `github-copilot`, `gemini-cli`, `claude-code`, `windsurf`, `cline`, `continue`, `roo`, `aider-desk`, `opencode`, `goose` y más (lista completa en el [repositorio vercel-labs/skills](https://github.com/vercel-labs/skills)).
 
 ```bash
-npx skills add mvanhorn/last30days-skill -g
+npx skills add wprzechrzta/last30days-skill -g
 ```
 
 El flag `-g` (global) instala en tu directorio de usuario, de modo que la skill queda disponible en todos los proyectos. Sin `-g`, `npx skills` instala solo en el proyecto, dentro de `./.skills/` (y se versiona con el repositorio). Para una herramienta que sirve para investigar el mundo entero, lo que quieres es la instalación global.
@@ -228,10 +228,10 @@ Codex de escritorio y otros hosts que trabajan a nivel de carpeta funcionan tant
 Por defecto se instala para el host que detecte `npx skills`. Para apuntar a uno concreto (o a varios):
 
 ```bash
-npx skills add mvanhorn/last30days-skill -g -a codex
-npx skills add mvanhorn/last30days-skill -g -a cursor
-npx skills add mvanhorn/last30days-skill -g -a gemini-cli
-npx skills add mvanhorn/last30days-skill -g -a codex -a cursor
+npx skills add wprzechrzta/last30days-skill -g -a codex
+npx skills add wprzechrzta/last30days-skill -g -a cursor
+npx skills add wprzechrzta/last30days-skill -g -a gemini-cli
+npx skills add wprzechrzta/last30days-skill -g -a codex -a cursor
 ```
 
 Para actualizar más adelante:
@@ -250,7 +250,7 @@ Puedes listarlo y desinstalarlo con `npx skills list -g` y `npx skills remove la
 
 ### DeepSeek Harness
 
-[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) carga skills desde `~/.agents/skills` (o `$DSH_AGENTS_HOME/skills` si está definido). Ahí es donde la instalación global con `npx skills add mvanhorn/last30days-skill -g` deja last30days, así que DSH lo detecta sin configuración adicional. Reinicia DSH después de instalar.
+[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) carga skills desde `~/.agents/skills` (o `$DSH_AGENTS_HOME/skills` si está definido). Ahí es donde la instalación global con `npx skills add wprzechrzta/last30days-skill -g` deja last30days, así que DSH lo detecta sin configuración adicional. Reinicia DSH después de instalar.
 
 ### claude.ai (web)
 
@@ -294,7 +294,7 @@ de last30days.
 ### Manual (para desarrolladores)
 
 ```bash
-git clone https://github.com/mvanhorn/last30days-skill.git
+git clone https://github.com/wprzechrzta/last30days-skill.git
 ln -s "$(pwd)/last30days-skill/skills/last30days" ~/.claude/skills/last30days
 ```
 

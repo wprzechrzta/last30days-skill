@@ -32,13 +32,13 @@ README này theo dõi pipeline v5 hiện tại. Đặc tả skill lúc chạy n�
 
 **Claude Code (khuyên dùng — tự động cập nhật qua marketplace):**
 ```
-/plugin marketplace add mvanhorn/last30days-skill
+/plugin marketplace add wprzechrzta/last30days-skill
 /plugin install last30days
 ```
 
 **Codex, Cursor, Copilot, Gemini CLI, hoặc bất kỳ host nào trong hơn 50 host [Agent Skills](https://agentskills.io):**
 ```
-npx skills add mvanhorn/last30days-skill -g
+npx skills add wprzechrzta/last30days-skill -g
 ```
 (`-g` cài đặt toàn cục cho người dùng của bạn, dùng được ở mọi dự án. Bỏ nó đi để giới hạn theo từng dự án.)
 
@@ -166,10 +166,10 @@ README này mô tả cây nguồn hiện tại; phiên bản bạn đã cài có
 
 | Nền tảng | Cài đặt | Cập nhật |
 |---------|---------|---------|
-| **Claude Code** (khuyên dùng) | `/plugin marketplace add mvanhorn/last30days-skill` | Tự động qua marketplace, hoặc `claude plugin update last30days@last30days-skill` |
-| **Grok** (xAI Build CLI) | `grok plugin marketplace add mvanhorn/last30days-skill` rồi `grok plugin install last30days` | `grok plugin update last30days` |
+| **Claude Code** (khuyên dùng) | `/plugin marketplace add wprzechrzta/last30days-skill` | Tự động qua marketplace, hoặc `claude plugin update last30days@last30days-skill` |
+| **Grok** (xAI Build CLI) | `grok plugin marketplace add wprzechrzta/last30days-skill` rồi `grok plugin install last30days` | `grok plugin update last30days` |
 | **Grok Bot** | [Thêm nó từ marketplace của Grok Bot](https://x.ai/bot/marketplace/bots/last30days) | Do marketplace quản lý |
-| **Codex, Cursor, Copilot, Gemini CLI, hoặc bất kỳ host nào trong hơn 50 host [Agent Skills](https://agentskills.io)** | `npx skills add mvanhorn/last30days-skill -g` | `npx skills update last30days -g` |
+| **Codex, Cursor, Copilot, Gemini CLI, hoặc bất kỳ host nào trong hơn 50 host [Agent Skills](https://agentskills.io)** | `npx skills add wprzechrzta/last30days-skill -g` | `npx skills update last30days -g` |
 | **claude.ai** (web) | [Tải `last30days.skill`](https://github.com/mvanhorn/last30days-skill/releases/latest/download/last30days.skill) và tải lên qua claude.ai > Customize > Skills > + > Create skill > Upload a skill | Tải lại và tải lên lại |
 | **Claude Desktop** | [Tải `.mcpb` cho nền tảng của bạn](https://github.com/mvanhorn/last30days-skill/releases/latest) và kéo vào Settings > Extensions | Tải lại và kéo gói mới vào |
 | **OpenClaw** | `clawhub install last30days-official` | `clawhub update last30days-official` |
@@ -179,7 +179,7 @@ Nhóm dự án chưa xác minh được cách cài đặt trên [**ChatGPT Work*
 ### Claude Code (khuyên dùng)
 
 ```
-/plugin marketplace add mvanhorn/last30days-skill
+/plugin marketplace add wprzechrzta/last30days-skill
 ```
 
 Khuyên dùng vì marketplace của Claude Code xử lý cập nhật cho bạn — bộ nhớ đệm plugin được đánh phiên bản và tự làm mới khi một bản phát hành mới ra mắt. Chạy `claude plugin update last30days@last30days-skill` để ép kiểm tra.
@@ -187,7 +187,7 @@ Khuyên dùng vì marketplace của Claude Code xử lý cập nhật cho bạn 
 Nếu bạn muốn dùng đường cài đặt agent-skills trên Claude Code, cách đó cũng được hỗ trợ:
 
 ```
-npx skills add mvanhorn/last30days-skill -g -a claude-code
+npx skills add wprzechrzta/last30days-skill -g -a claude-code
 ```
 
 ### Link dùng thử nhanh
@@ -201,13 +201,13 @@ Plugin gốc và bản cài `npx skills` có thể cùng tồn tại. Lưu ý Cl
 [Grok Build](https://docs.x.ai/build/features/skills-plugins-marketplaces) (`grok`) cài đặt last30days như một plugin gốc. Cài đặt trực tiếp theo dõi repository:
 
 ```bash
-grok plugin install mvanhorn/last30days-skill
+grok plugin install wprzechrzta/last30days-skill
 ```
 
 Hoặc thêm repo này làm nguồn marketplace, rồi cài đặt theo tên plugin:
 
 ```bash
-grok plugin marketplace add mvanhorn/last30days-skill
+grok plugin marketplace add wprzechrzta/last30days-skill
 grok plugin install last30days
 ```
 
@@ -218,7 +218,7 @@ Thêm `--trust` để bỏ qua xác nhận cài đặt. Cập nhật bằng `gro
 Cài đặt qua CLI [Agent Skills](https://agentskills.io) mở — hỗ trợ hơn 50 harness bao gồm `codex`, `cursor`, `github-copilot`, `gemini-cli`, `claude-code`, `windsurf`, `cline`, `continue`, `roo`, `aider-desk`, `opencode`, `goose`, và hơn nữa (danh sách đầy đủ trên [vercel-labs/skills repo](https://github.com/vercel-labs/skills)).
 
 ```bash
-npx skills add mvanhorn/last30days-skill -g
+npx skills add wprzechrzta/last30days-skill -g
 ```
 
 Cờ `-g` (toàn cục) cài đặt vào thư mục người dùng của bạn để skill khả dụng ở mọi dự án. Không có `-g`, `npx skills` cài đặt cục bộ theo dự án vào `./.skills/` (được commit cùng repo). Với một công cụ nghiên cứu thế giới, toàn cục là thứ bạn muốn.
@@ -228,10 +228,10 @@ Codex desktop và các host chế độ thư mục khác có thể hoạt độn
 Theo mặc định, việc này cài đặt cho bất kỳ harness nào `npx skills` phát hiện. Để nhắm một harness cụ thể (hoặc nhiều):
 
 ```bash
-npx skills add mvanhorn/last30days-skill -g -a codex
-npx skills add mvanhorn/last30days-skill -g -a cursor
-npx skills add mvanhorn/last30days-skill -g -a gemini-cli
-npx skills add mvanhorn/last30days-skill -g -a codex -a cursor
+npx skills add wprzechrzta/last30days-skill -g -a codex
+npx skills add wprzechrzta/last30days-skill -g -a cursor
+npx skills add wprzechrzta/last30days-skill -g -a gemini-cli
+npx skills add wprzechrzta/last30days-skill -g -a codex -a cursor
 ```
 
 Cập nhật sau bằng:
@@ -250,7 +250,7 @@ Liệt kê và gỡ bỏ bằng `npx skills list -g` và `npx skills remove last
 
 ### DeepSeek Harness
 
-[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) tải các skill từ `~/.agents/skills` (hoặc `$DSH_AGENTS_HOME/skills` khi được thiết lập). Đây chính là thư mục mà lệnh cài đặt toàn cục `npx skills add mvanhorn/last30days-skill -g` ở trên lưu last30days, nên DSH tự nhận diện mà không cần cấu hình thêm. Khởi động lại DSH sau khi cài đặt.
+[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) tải các skill từ `~/.agents/skills` (hoặc `$DSH_AGENTS_HOME/skills` khi được thiết lập). Đây chính là thư mục mà lệnh cài đặt toàn cục `npx skills add wprzechrzta/last30days-skill -g` ở trên lưu last30days, nên DSH tự nhận diện mà không cần cấu hình thêm. Khởi động lại DSH sau khi cài đặt.
 
 ### claude.ai (web)
 
@@ -293,7 +293,7 @@ cho OpenClaw. TweetClaw do Xquik-dev duy trì và chỉ được liệt kê ở 
 ### Thủ công (nhà phát triển)
 
 ```bash
-git clone https://github.com/mvanhorn/last30days-skill.git
+git clone https://github.com/wprzechrzta/last30days-skill.git
 ln -s "$(pwd)/last30days-skill/skills/last30days" ~/.claude/skills/last30days
 ```
 

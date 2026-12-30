@@ -10,7 +10,7 @@ version = "0.1.0"
 edition = "2024"
 rust-version = "1.85"
 license = "MIT"
-repository = "https://github.com/mvanhorn/last30days-skill"
+repository = "https://github.com/wprzechrzta/last30days-skill"
 
 [workspace.dependencies]
 anyhow = "1.0"

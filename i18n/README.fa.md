@@ -32,13 +32,13 @@
 
 **Claude Code (توصیه‌شده — به‌روزرسانی خودکار از طریق بازارچه):**
 ```
-/plugin marketplace add mvanhorn/last30days-skill
+/plugin marketplace add wprzechrzta/last30days-skill
 /plugin install last30days
 ```
 
 **Codex، Cursor، Copilot، Gemini CLI یا بیش از ۵۰ میزبان [Agent Skills](https://agentskills.io):**
 ```
-npx skills add mvanhorn/last30days-skill -g
+npx skills add wprzechrzta/last30days-skill -g
 ```
 (`-g` اسکیل را به صورت سراسری برای کاربر شما نصب می‌کند تا در تمام پروژه‌ها در دسترس باشد. برای محدود کردن آن به یک پروژه، این پرچم را حذف کنید.)
 
@@ -166,10 +166,10 @@ npx skills add mvanhorn/last30days-skill -g
 
 | محیط کاربری | روش نصب | به‌روزرسانی‌ها |
 |-------------|---------|----------------|
-| **Claude Code** (توصیه‌شده) | `/plugin marketplace add mvanhorn/last30days-skill` | خودکار از طریق بازارچه، یا `claude plugin update last30days@last30days-skill` |
-| **Grok** (xAI Build CLI) | `grok plugin marketplace add mvanhorn/last30days-skill` سپس `grok plugin install last30days` | `grok plugin update last30days` |
+| **Claude Code** (توصیه‌شده) | `/plugin marketplace add wprzechrzta/last30days-skill` | خودکار از طریق بازارچه، یا `claude plugin update last30days@last30days-skill` |
+| **Grok** (xAI Build CLI) | `grok plugin marketplace add wprzechrzta/last30days-skill` سپس `grok plugin install last30days` | `grok plugin update last30days` |
 | **Grok Bot** | [افزودن آن از بازارچه Grok Bot](https://x.ai/bot/marketplace/bots/last30days) | مدیریت توسط بازارچه |
-| **Codex، Cursor، Copilot، Gemini CLI یا بیش از ۵۰ میزبان [Agent Skills](https://agentskills.io)** | `npx skills add mvanhorn/last30days-skill -g` | `npx skills update last30days -g` |
+| **Codex، Cursor، Copilot، Gemini CLI یا بیش از ۵۰ میزبان [Agent Skills](https://agentskills.io)** | `npx skills add wprzechrzta/last30days-skill -g` | `npx skills update last30days -g` |
 | **claude.ai** (نسخه وب) | [دانلود `last30days.skill`](https://github.com/mvanhorn/last30days-skill/releases/latest/download/last30days.skill) و آپلود از طریق claude.ai > Customize > Skills > + > Create skill > Upload a skill | دانلود مجدد و آپلود دوباره |
 | **Claude Desktop** | [دانلود فایل `.mcpb` متناسب با پلتفرم شما](https://github.com/mvanhorn/last30days-skill/releases/latest) و کشیدن آن به Settings > Extensions | دانلود مجدد و کشیدن باندل جدید |
 | **OpenClaw** | `clawhub install last30days-official` | `clawhub update last30days-official` |
@@ -179,7 +179,7 @@ npx skills add mvanhorn/last30days-skill -g
 ### Claude Code (توصیه‌شده)
 
 ```
-/plugin marketplace add mvanhorn/last30days-skill
+/plugin marketplace add wprzechrzta/last30days-skill
 ```
 
 توصیه می‌شود زیرا بازارچه Claude Code به‌روزرسانی‌ها را برای شما مدیریت می‌کند — حافظه کش پلاگین نسخه‌بندی شده و هنگام انتشار نسخه جدید به طور خودکار تازه‌سازی می‌شود. برای بررسی دستی، دستور `claude plugin update last30days@last30days-skill` را اجرا کنید.
@@ -187,7 +187,7 @@ npx skills add mvanhorn/last30days-skill -g
 اگر ترجیح می‌دهید از مسیر نصب agent-skills روی Claude Code استفاده کنید، این مورد نیز پشتیبانی می‌شود:
 
 ```
-npx skills add mvanhorn/last30days-skill -g -a claude-code
+npx skills add wprzechrzta/last30days-skill -g -a claude-code
 ```
 
 ### لینک تست سریع
@@ -201,13 +201,13 @@ npx skills add mvanhorn/last30days-skill -g -a claude-code
 ابزار [Grok Build](https://docs.x.ai/build/features/skills-plugins-marketplaces) (`grok`) اسکیل last30days را به عنوان یک پلاگین بومی نصب می‌کند. نصب مستقیم مخزن را دنبال می‌کند:
 
 ```bash
-grok plugin install mvanhorn/last30days-skill
+grok plugin install wprzechrzta/last30days-skill
 ```
 
 یا این مخزن را به عنوان یک منبع بازارچه اضافه کنید، سپس با نام پلاگین نصب نمایید:
 
 ```bash
-grok plugin marketplace add mvanhorn/last30days-skill
+grok plugin marketplace add wprzechrzta/last30days-skill
 grok plugin install last30days
 ```
 
@@ -218,7 +218,7 @@ grok plugin install last30days
 نصب از طریق CLI متن‌باز [Agent Skills](https://agentskills.io) — از بیش از ۵۰ محیط پشتیبانی می‌کند از جمله `codex`، `cursor`، `github-copilot`، `gemini-cli`، `claude-code`، `windsurf`، `cline`، `continue`، `roo`، `aider-desk`، `opencode`، `goose` و موارد دیگر (لیست کامل در [مخزن vercel-labs/skills](https://github.com/vercel-labs/skills)).
 
 ```bash
-npx skills add mvanhorn/last30days-skill -g
+npx skills add wprzechrzta/last30days-skill -g
 ```
 
 پرچم `-g` (سراسری) اسکیل را در دایرکتوری کاربری شما نصب می‌کند تا در تمام پروژه‌ها در دسترس باشد. بدون `-g`، ابزار `npx skills` آن را به صورت محلی در `./.skills/` پروژه نصب می‌کند (که در مخزن کامیت می‌شود). برای ابزاری که تمام دنیا را پژوهش می‌کند، نصب سراسری همان چیزی است که می‌خواهید.
@@ -228,10 +228,10 @@ npx skills add mvanhorn/last30days-skill -g
 به طور پیش‌فرض این دستور برای هر محیطی که `npx skills` شناسایی کند نصب می‌شود. برای هدف قرار دادن یک محیط خاص (یا چند محیط):
 
 ```bash
-npx skills add mvanhorn/last30days-skill -g -a codex
-npx skills add mvanhorn/last30days-skill -g -a cursor
-npx skills add mvanhorn/last30days-skill -g -a gemini-cli
-npx skills add mvanhorn/last30days-skill -g -a codex -a cursor
+npx skills add wprzechrzta/last30days-skill -g -a codex
+npx skills add wprzechrzta/last30days-skill -g -a cursor
+npx skills add wprzechrzta/last30days-skill -g -a gemini-cli
+npx skills add wprzechrzta/last30days-skill -g -a codex -a cursor
 ```
 
 بعداً با دستور زیر به‌روزرسانی کنید:
@@ -250,7 +250,7 @@ npx skills update -g
 
 ### DeepSeek Harness
 
-[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) مهارت‌ها را از `~/.agents/skills` (یا `$DSH_AGENTS_HOME/skills` در صورت تنظیم) بارگذاری می‌کند. نصب سراسری با `npx skills add mvanhorn/last30days-skill -g` دقیقاً last30days را همین‌جا قرار می‌دهد، بنابراین DSH بدون تنظیمات اضافه آن را پیدا می‌کند. پس از نصب، DSH را دوباره راه‌اندازی کنید.
+[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) مهارت‌ها را از `~/.agents/skills` (یا `$DSH_AGENTS_HOME/skills` در صورت تنظیم) بارگذاری می‌کند. نصب سراسری با `npx skills add wprzechrzta/last30days-skill -g` دقیقاً last30days را همین‌جا قرار می‌دهد، بنابراین DSH بدون تنظیمات اضافه آن را پیدا می‌کند. پس از نصب، DSH را دوباره راه‌اندازی کنید.
 
 ### claude.ai (وب)
 
@@ -289,7 +289,7 @@ clawhub install last30days-official
 ### نصب دستی (برای توسعه‌دهندگان)
 
 ```bash
-git clone https://github.com/mvanhorn/last30days-skill.git
+git clone https://github.com/wprzechrzta/last30days-skill.git
 ln -s "$(pwd)/last30days-skill/skills/last30days" ~/.claude/skills/last30days
 ```
 
