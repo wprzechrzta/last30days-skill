@@ -33,14 +33,14 @@
 **التثبيت على Claude Code (الخيار الموصى به، مع تحديثات عبر Marketplace):**
 
 ```
-/plugin marketplace add mvanhorn/last30days-skill
+/plugin marketplace add wprzechrzta/last30days-skill
 /plugin install last30days
 ```
 
 **التثبيت على Codex أو Cursor أو Copilot أو Gemini CLI، وأكثر من 50 بيئة تدعم [Agent Skills](https://agentskills.io):**
 
 ```
-npx skills add mvanhorn/last30days-skill -g
+npx skills add wprzechrzta/last30days-skill -g
 ```
 
 يتيح الخيار `-g` المهارة لجميع مشاريع المستخدم، ويمكن حذفه لتثبيتها داخل مشروع واحد
@@ -175,10 +175,10 @@ npx skills add mvanhorn/last30days-skill -g
 
 | البيئة | طريقة التثبيت | التحديث |
 |--------|--------------|---------|
-| **Claude Code** (موصى به) | `/plugin marketplace add mvanhorn/last30days-skill` | تلقائيا عبر Marketplace أو بالأمر `claude plugin update last30days@last30days-skill` |
-| **Grok** (xAI Build CLI) | `grok plugin marketplace add mvanhorn/last30days-skill` ثم `grok plugin install last30days` | `grok plugin update last30days` |
+| **Claude Code** (موصى به) | `/plugin marketplace add wprzechrzta/last30days-skill` | تلقائيا عبر Marketplace أو بالأمر `claude plugin update last30days@last30days-skill` |
+| **Grok** (xAI Build CLI) | `grok plugin marketplace add wprzechrzta/last30days-skill` ثم `grok plugin install last30days` | `grok plugin update last30days` |
 | **Grok Bot** | [أضفه من سوق Grok Bot](https://x.ai/bot/marketplace/bots/last30days) | يديره السوق |
-| **Codex وCursor وCopilot وGemini CLI وأكثر من 50 بيئة [Agent Skills](https://agentskills.io)** | `npx skills add mvanhorn/last30days-skill -g` | `npx skills update last30days -g` |
+| **Codex وCursor وCopilot وGemini CLI وأكثر من 50 بيئة [Agent Skills](https://agentskills.io)** | `npx skills add wprzechrzta/last30days-skill -g` | `npx skills update last30days -g` |
 | **claude.ai** | [تحميل `last30days.skill`](https://github.com/mvanhorn/last30days-skill/releases/latest/download/last30days.skill) ورفعه من Customize > Skills > + > Create skill > Upload a skill | تحميل الإصدار الأحدث ورفعه مجددا |
 | **Claude Desktop** | [تحميل `.mcpb` المناسب لجهازك](https://github.com/mvanhorn/last30days-skill/releases/latest) وإضافته من Settings > Extensions | تحميل الحزمة الجديدة وإضافتها |
 | **OpenClaw** | `clawhub install last30days-official` | `clawhub update last30days-official` |
@@ -188,7 +188,7 @@ npx skills add mvanhorn/last30days-skill -g
 ### Claude Code (موصى به)
 
 ```
-/plugin marketplace add mvanhorn/last30days-skill
+/plugin marketplace add wprzechrzta/last30days-skill
 ```
 
 التثبيت عبر Marketplace مناسب لمن يريد تحديثات تلقائية عند نشر إصدار جديد، ويمكن طلب التحقق من التحديث يدويا عبر `claude plugin update last30days@last30days-skill`
@@ -196,7 +196,7 @@ npx skills add mvanhorn/last30days-skill -g
 وإذا كنت تفضل التثبيت عبر Agent Skills على Claude Code، فهذا الخيار متاح أيضا:
 
 ```
-npx skills add mvanhorn/last30days-skill -g -a claude-code
+npx skills add wprzechrzta/last30days-skill -g -a claude-code
 ```
 
 ### رابط للتجربة السريعة
@@ -210,13 +210,13 @@ npx skills add mvanhorn/last30days-skill -g -a claude-code
 يدعم [Grok Build](https://docs.x.ai/build/features/skills-plugins-marketplaces) تثبيت last30days كإضافة مباشرة تتبع المستودع:
 
 ```bash
-grok plugin install mvanhorn/last30days-skill
+grok plugin install wprzechrzta/last30days-skill
 ```
 
 أو إضافة المستودع كمصدر للـMarketplace ثم تثبيت الإضافة بالاسم:
 
 ```bash
-grok plugin marketplace add mvanhorn/last30days-skill
+grok plugin marketplace add wprzechrzta/last30days-skill
 grok plugin install last30days
 ```
 
@@ -229,7 +229,7 @@ grok plugin install last30days
 تدعم أداة [Agent Skills](https://agentskills.io) أكثر من 50 بيئة، منها `codex` و`cursor` و`github-copilot` و`gemini-cli` و`claude-code` و`windsurf` و`cline` و`continue` و`roo` و`aider-desk` و`opencode` و`goose`، والقائمة الكاملة في [vercel-labs/skills](https://github.com/vercel-labs/skills)
 
 ```bash
-npx skills add mvanhorn/last30days-skill -g
+npx skills add wprzechrzta/last30days-skill -g
 ```
 
 يثبت `-g` المهارة على مستوى المستخدم لتتوفر في جميع مشاريعه، وبدونه يثبتها `npx skills` محليا داخل `./.skills/` في المشروع
@@ -241,10 +241,10 @@ npx skills add mvanhorn/last30days-skill -g
 لتحديد بيئة بعينها أو أكثر:
 
 ```bash
-npx skills add mvanhorn/last30days-skill -g -a codex
-npx skills add mvanhorn/last30days-skill -g -a cursor
-npx skills add mvanhorn/last30days-skill -g -a gemini-cli
-npx skills add mvanhorn/last30days-skill -g -a codex -a cursor
+npx skills add wprzechrzta/last30days-skill -g -a codex
+npx skills add wprzechrzta/last30days-skill -g -a cursor
+npx skills add wprzechrzta/last30days-skill -g -a gemini-cli
+npx skills add wprzechrzta/last30days-skill -g -a codex -a cursor
 ```
 
 للتحديث لاحقا:
@@ -263,7 +263,7 @@ npx skills update -g
 
 ### DeepSeek Harness
 
-يحمّل [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) المهارات من `~/.agents/skills` (أو `$DSH_AGENTS_HOME/skills` عند تعيينه). وهذا هو المكان الذي يضع فيه التثبيت العام `npx skills add mvanhorn/last30days-skill -g` مهارة last30days، لذلك يتعرّف عليها DSH دون أي إعداد إضافي. أعد تشغيل DSH بعد التثبيت.
+يحمّل [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) المهارات من `~/.agents/skills` (أو `$DSH_AGENTS_HOME/skills` عند تعيينه). وهذا هو المكان الذي يضع فيه التثبيت العام `npx skills add wprzechrzta/last30days-skill -g` مهارة last30days، لذلك يتعرّف عليها DSH دون أي إعداد إضافي. أعد تشغيل DSH بعد التثبيت.
 
 ### claude.ai (الويب)
 
@@ -302,7 +302,7 @@ clawhub install last30days-official
 ### التثبيت اليدوي (للمطورين)
 
 ```bash
-git clone https://github.com/mvanhorn/last30days-skill.git
+git clone https://github.com/wprzechrzta/last30days-skill.git
 ln -s "$(pwd)/last30days-skill/skills/last30days" ~/.claude/skills/last30days
 ```
 

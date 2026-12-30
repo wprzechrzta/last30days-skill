@@ -32,13 +32,13 @@ README ini mengikuti pipeline v5 saat ini. Spesifikasi runtime skill ada di [ski
 
 **Claude Code (direkomendasikan — update otomatis lewat marketplace):**
 ```
-/plugin marketplace add mvanhorn/last30days-skill
+/plugin marketplace add wprzechrzta/last30days-skill
 /plugin install last30days
 ```
 
 **Codex, Cursor, Copilot, Gemini CLI, atau salah satu dari 50+ host [Agent Skills](https://agentskills.io):**
 ```
-npx skills add mvanhorn/last30days-skill -g
+npx skills add wprzechrzta/last30days-skill -g
 ```
 (`-g` menginstal secara global untuk user Anda, tersedia di semua proyek. Hapus flag ini untuk instalasi per proyek.)
 
@@ -166,10 +166,10 @@ README ini menjelaskan source tree saat ini; versi yang Anda instal bisa berbeda
 
 | Platform | Instalasi | Update |
 |---------|---------|---------|
-| **Claude Code** (direkomendasikan) | `/plugin marketplace add mvanhorn/last30days-skill` | Otomatis lewat marketplace, atau `claude plugin update last30days@last30days-skill` |
-| **Grok** (xAI Build CLI) | `grok plugin marketplace add mvanhorn/last30days-skill` lalu `grok plugin install last30days` | `grok plugin update last30days` |
+| **Claude Code** (direkomendasikan) | `/plugin marketplace add wprzechrzta/last30days-skill` | Otomatis lewat marketplace, atau `claude plugin update last30days@last30days-skill` |
+| **Grok** (xAI Build CLI) | `grok plugin marketplace add wprzechrzta/last30days-skill` lalu `grok plugin install last30days` | `grok plugin update last30days` |
 | **Grok Bot** | [Tambahkan dari marketplace Grok Bot](https://x.ai/bot/marketplace/bots/last30days) | Dikelola oleh marketplace |
-| **Codex, Cursor, Copilot, Gemini CLI, atau salah satu dari 50+ host [Agent Skills](https://agentskills.io)** | `npx skills add mvanhorn/last30days-skill -g` | `npx skills update last30days -g` |
+| **Codex, Cursor, Copilot, Gemini CLI, atau salah satu dari 50+ host [Agent Skills](https://agentskills.io)** | `npx skills add wprzechrzta/last30days-skill -g` | `npx skills update last30days -g` |
 | **claude.ai** (web) | [Unduh `last30days.skill`](https://github.com/mvanhorn/last30days-skill/releases/latest/download/last30days.skill) lalu upload lewat claude.ai > Customize > Skills > + > Create skill > Upload a skill | Unduh ulang dan upload ulang |
 | **Claude Desktop** | [Unduh `.mcpb` untuk platform Anda](https://github.com/mvanhorn/last30days-skill/releases/latest) lalu seret ke Settings > Extensions | Unduh ulang dan seret bundle baru ke dalamnya |
 | **OpenClaw** | `clawhub install last30days-official` | `clawhub update last30days-official` |
@@ -179,7 +179,7 @@ Tim proyek belum memverifikasi cara instalasi di [**ChatGPT Work**](../CONFIGURA
 ### Claude Code (direkomendasikan)
 
 ```
-/plugin marketplace add mvanhorn/last30days-skill
+/plugin marketplace add wprzechrzta/last30days-skill
 ```
 
 Direkomendasikan karena marketplace Claude Code menangani update untuk Anda — cache plugin memiliki versi dan diperbarui otomatis saat rilis baru terbit. Jalankan `claude plugin update last30days@last30days-skill` untuk memaksa pengecekan.
@@ -187,7 +187,7 @@ Direkomendasikan karena marketplace Claude Code menangani update untuk Anda — 
 Jika Anda lebih suka menggunakan jalur instalasi agent-skills di Claude Code, itu juga didukung:
 
 ```
-npx skills add mvanhorn/last30days-skill -g -a claude-code
+npx skills add wprzechrzta/last30days-skill -g -a claude-code
 ```
 
 ### Link Coba Cepat
@@ -201,13 +201,13 @@ Plugin native dan instalasi `npx skills` bisa berdampingan. Perlu dicatat bahwa 
 [Grok Build](https://docs.x.ai/build/features/skills-plugins-marketplaces) (`grok`) menginstal last30days sebagai plugin native. Instalasi langsung mengikuti repository:
 
 ```bash
-grok plugin install mvanhorn/last30days-skill
+grok plugin install wprzechrzta/last30days-skill
 ```
 
 Atau tambahkan repo ini sebagai sumber marketplace, lalu instal berdasarkan nama plugin:
 
 ```bash
-grok plugin marketplace add mvanhorn/last30days-skill
+grok plugin marketplace add wprzechrzta/last30days-skill
 grok plugin install last30days
 ```
 
@@ -218,7 +218,7 @@ Tambahkan `--trust` untuk melewati konfirmasi instalasi. Update dengan `grok plu
 Instal lewat CLI terbuka [Agent Skills](https://agentskills.io) — mendukung 50+ harness termasuk `codex`, `cursor`, `github-copilot`, `gemini-cli`, `claude-code`, `windsurf`, `cline`, `continue`, `roo`, `aider-desk`, `opencode`, `goose`, dan lainnya (daftar lengkap di [repo vercel-labs/skills](https://github.com/vercel-labs/skills)).
 
 ```bash
-npx skills add mvanhorn/last30days-skill -g
+npx skills add wprzechrzta/last30days-skill -g
 ```
 
 Flag `-g` (global) menginstal ke direktori user Anda sehingga skill tersedia di semua proyek. Tanpa `-g`, `npx skills` menginstal secara lokal di proyek ke `./.skills/` (ikut di-commit bersama repo). Untuk tool riset yang menjangkau seluruh dunia, global adalah pilihan yang tepat.
@@ -228,10 +228,10 @@ Codex desktop dan host mode folder lainnya bisa bekerja di folder biasa maupun r
 Secara default, perintah ini menginstal untuk harness mana pun yang terdeteksi oleh `npx skills`. Untuk menargetkan satu harness tertentu (atau beberapa):
 
 ```bash
-npx skills add mvanhorn/last30days-skill -g -a codex
-npx skills add mvanhorn/last30days-skill -g -a cursor
-npx skills add mvanhorn/last30days-skill -g -a gemini-cli
-npx skills add mvanhorn/last30days-skill -g -a codex -a cursor
+npx skills add wprzechrzta/last30days-skill -g -a codex
+npx skills add wprzechrzta/last30days-skill -g -a cursor
+npx skills add wprzechrzta/last30days-skill -g -a gemini-cli
+npx skills add wprzechrzta/last30days-skill -g -a codex -a cursor
 ```
 
 Update nanti dengan:
@@ -250,7 +250,7 @@ Tampilkan daftar dan hapus dengan `npx skills list -g` dan `npx skills remove la
 
 ### DeepSeek Harness
 
-[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) memuat skill dari `~/.agents/skills` (atau `$DSH_AGENTS_HOME/skills` jika diatur). Di situlah instalasi global `npx skills add mvanhorn/last30days-skill -g` di atas menaruh last30days, sehingga DSH langsung mengenalinya tanpa setup tambahan. Restart DSH setelah instalasi.
+[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) memuat skill dari `~/.agents/skills` (atau `$DSH_AGENTS_HOME/skills` jika diatur). Di situlah instalasi global `npx skills add wprzechrzta/last30days-skill -g` di atas menaruh last30days, sehingga DSH langsung mengenalinya tanpa setup tambahan. Restart DSH setelah instalasi.
 
 ### claude.ai (web)
 
@@ -289,7 +289,7 @@ Untuk workflow aksi X/Twitter di luar riset `/last30days`, seperti memposting tw
 ### Manual (developer)
 
 ```bash
-git clone https://github.com/mvanhorn/last30days-skill.git
+git clone https://github.com/wprzechrzta/last30days-skill.git
 ln -s "$(pwd)/last30days-skill/skills/last30days" ~/.claude/skills/last30days
 ```
 

@@ -4,8 +4,8 @@ version: "5.1.2"
 description: "Research the last 30 days; doctor diagnoses broken sources."
 argument-hint: 'last30days nvidia earnings reaction | last30days AI video tools | last30days what users want in react'
 allowed-tools: Bash, Read, Write, AskUserQuestion, WebSearch
-homepage: https://github.com/mvanhorn/last30days-skill
-repository: https://github.com/mvanhorn/last30days-skill
+homepage: https://github.com/wprzechrzta/last30days-skill
+repository: https://github.com/wprzechrzta/last30days-skill
 author: mvanhorn
 license: MIT
 user-invocable: true
@@ -37,7 +37,7 @@ metadata:
     files:
       - "scripts/*"
       - "references/*"
-    homepage: https://github.com/mvanhorn/last30days-skill
+    homepage: https://github.com/wprzechrzta/last30days-skill
     tags:
       - research
       - deep-research

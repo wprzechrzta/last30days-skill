@@ -11,17 +11,17 @@ This guide covers installing last30days on Hermes AI Agent.
 ## Installation
 
 ```bash
-hermes skills install mvanhorn/last30days-skill/skills/last30days --force
+hermes skills install wprzechrzta/last30days-skill/skills/last30days --force
 ```
 
 Hermes's install-time scanner rates this skill `caution`, not `dangerous`: it flags ordinary things a research tool does, such as reading its own config from environment variables and running `yt-dlp` with `subprocess`. Hermes blocks a `caution` community skill unless you pass `--force`. Run `hermes skills list` to confirm it shows up. A session that is already open needs `/reload-skills` (or a new session) to pick it up.
 
-Use the full `owner/repo/skills/last30days` path shown above. Do not install from a raw `SKILL.md` URL: that route copies only the files `SKILL.md` names directly and leaves out most of `scripts/lib/`, so research runs fail. The shorter `hermes skills install mvanhorn/last30days-skill` goes through the skills.sh index, which has served stale snapshots of this repo before ([vercel-labs/skills#1602](https://github.com/vercel-labs/skills/issues/1602)).
+Use the full `owner/repo/skills/last30days` path shown above. Do not install from a raw `SKILL.md` URL: that route copies only the files `SKILL.md` names directly and leaves out most of `scripts/lib/`, so research runs fail. The shorter `hermes skills install wprzechrzta/last30days-skill` goes through the skills.sh index, which has served stale snapshots of this repo before ([vercel-labs/skills#1602](https://github.com/vercel-labs/skills/issues/1602)).
 
 If the install is ever blocked again (`dangerous` verdict, "--force does not override a dangerous verdict"), please open an issue with the scan output, and copy the skill in by hand meanwhile:
 
 ```bash
-git clone https://github.com/mvanhorn/last30days-skill.git
+git clone https://github.com/wprzechrzta/last30days-skill.git
 mkdir -p ~/.hermes/skills/research
 cp -r last30days-skill/skills/last30days ~/.hermes/skills/research/
 ```
@@ -33,7 +33,7 @@ That deploys the skill straight from this repo's default branch to `~/.hermes/sk
 If you're hacking on the skill locally and want edits to propagate to Hermes without re-copying, symlink your working tree instead of `cp`:
 
 ```bash
-git clone https://github.com/mvanhorn/last30days-skill.git
+git clone https://github.com/wprzechrzta/last30days-skill.git
 mkdir -p ~/.hermes/skills/research
 ln -s "$(pwd)/last30days-skill/skills/last30days" ~/.hermes/skills/research/last30days
 ```
@@ -115,7 +115,7 @@ python3.12 scripts/last30days.py --diagnose
 Re-run the install command. `--force` replaces the installed copy with the current version:
 
 ```bash
-hermes skills install mvanhorn/last30days-skill/skills/last30days --force
+hermes skills install wprzechrzta/last30days-skill/skills/last30days --force
 ```
 
 `hermes skills update last30days` reports "No updates available" for a copy that was put in by hand (`git clone` + `cp`), and it reinstalls without `--force`, so Hermes blocks the `caution` verdict. Use the install command instead. If an older copy was put in by hand, remove that folder first (for example `~/.hermes/skills/research/last30days`). To keep copying by hand instead:

@@ -32,13 +32,13 @@
 
 **Claude Code (рекомендуем, обновляется сам через маркетплейс):**
 ```
-/plugin marketplace add mvanhorn/last30days-skill
+/plugin marketplace add wprzechrzta/last30days-skill
 /plugin install last30days
 ```
 
 **Codex, Cursor, Copilot, Gemini CLI и ещё 50+ хостов [Agent Skills](https://agentskills.io):**
 ```
-npx skills add mvanhorn/last30days-skill -g
+npx skills add wprzechrzta/last30days-skill -g
 ```
 С флагом `-g` скилл ставится глобально и доступен во всех ваших проектах. Без флага скилл встанет только в текущий проект.
 
@@ -166,10 +166,10 @@ v4 узнаёт, что делает компания, ещё до анонса,
 
 | Где | Установка | Обновления |
 |---------|---------|---------|
-| **Claude Code** (рекомендуем) | `/plugin marketplace add mvanhorn/last30days-skill` | Сами через маркетплейс или `claude plugin update last30days@last30days-skill` |
-| **Grok** (xAI Build CLI) | `grok plugin marketplace add mvanhorn/last30days-skill`, затем `grok plugin install last30days` | `grok plugin update last30days` |
+| **Claude Code** (рекомендуем) | `/plugin marketplace add wprzechrzta/last30days-skill` | Сами через маркетплейс или `claude plugin update last30days@last30days-skill` |
+| **Grok** (xAI Build CLI) | `grok plugin marketplace add wprzechrzta/last30days-skill`, затем `grok plugin install last30days` | `grok plugin update last30days` |
 | **Grok Bot** | [Добавьте из маркетплейса Grok Bot](https://x.ai/bot/marketplace/bots/last30days) | Управляет маркетплейс |
-| **Codex, Cursor, Copilot, Gemini CLI и ещё 50+ хостов [Agent Skills](https://agentskills.io)** | `npx skills add mvanhorn/last30days-skill -g` | `npx skills update last30days -g` |
+| **Codex, Cursor, Copilot, Gemini CLI и ещё 50+ хостов [Agent Skills](https://agentskills.io)** | `npx skills add wprzechrzta/last30days-skill -g` | `npx skills update last30days -g` |
 | **claude.ai** (в браузере) | [Скачайте `last30days.skill`](https://github.com/mvanhorn/last30days-skill/releases/latest/download/last30days.skill) и загрузите через claude.ai > Customize > Skills > + > Create skill > Upload a skill | Скачайте и загрузите заново |
 | **Claude Desktop** | [Скачайте `.mcpb` для своей платформы](https://github.com/mvanhorn/last30days-skill/releases/latest) и перетащите в Settings > Extensions | Скачайте и перетащите новый пакет |
 | **OpenClaw** | `clawhub install last30days-official` | `clawhub update last30days-official` |
@@ -179,7 +179,7 @@ v4 узнаёт, что делает компания, ещё до анонса,
 ### Claude Code (рекомендуем)
 
 ```
-/plugin marketplace add mvanhorn/last30days-skill
+/plugin marketplace add wprzechrzta/last30days-skill
 ```
 
 Рекомендуем этот способ: маркетплейс Claude Code сам подтягивает новые релизы, потому что кеш плагина привязан к версии. Чтобы проверить обновления принудительно, запустите `claude plugin update last30days@last30days-skill`.
@@ -187,7 +187,7 @@ v4 узнаёт, что делает компания, ещё до анонса,
 Если в Claude Code вам удобнее установка через agent-skills, она тоже поддерживается:
 
 ```
-npx skills add mvanhorn/last30days-skill -g -a claude-code
+npx skills add wprzechrzta/last30days-skill -g -a claude-code
 ```
 
 ### Попробовать по ссылке
@@ -201,13 +201,13 @@ npx skills add mvanhorn/last30days-skill -g -a claude-code
 [Grok Build](https://docs.x.ai/build/features/skills-plugins-marketplaces) (`grok`) ставит last30days как нативный плагин. При прямой установке плагин обновляется вслед за репозиторием:
 
 ```bash
-grok plugin install mvanhorn/last30days-skill
+grok plugin install wprzechrzta/last30days-skill
 ```
 
 Или добавьте этот репозиторий как источник маркетплейса и установите плагин по имени:
 
 ```bash
-grok plugin marketplace add mvanhorn/last30days-skill
+grok plugin marketplace add wprzechrzta/last30days-skill
 grok plugin install last30days
 ```
 
@@ -218,7 +218,7 @@ grok plugin install last30days
 Установите через открытый CLI [Agent Skills](https://agentskills.io). Он поддерживает 50+ хостов, среди них `codex`, `cursor`, `github-copilot`, `gemini-cli`, `claude-code`, `windsurf`, `cline`, `continue`, `roo`, `aider-desk`, `opencode`, `goose` и другие (полный список — в [репозитории vercel-labs/skills](https://github.com/vercel-labs/skills)).
 
 ```bash
-npx skills add mvanhorn/last30days-skill -g
+npx skills add wprzechrzta/last30days-skill -g
 ```
 
 Флаг `-g` (global) ставит скилл в папку пользователя, и он доступен во всех проектах. Без флага `-g` команда `npx skills` ставит скилл в папку проекта `./.skills/`, и он попадает в коммиты репозитория. Для инструмента, который исследует весь мир, нужна глобальная установка.
@@ -228,10 +228,10 @@ Codex desktop и другие хосты с режимом папок могут
 По умолчанию скилл ставится в тот хост, который обнаружит `npx skills`. Чтобы выбрать конкретный хост (или несколько):
 
 ```bash
-npx skills add mvanhorn/last30days-skill -g -a codex
-npx skills add mvanhorn/last30days-skill -g -a cursor
-npx skills add mvanhorn/last30days-skill -g -a gemini-cli
-npx skills add mvanhorn/last30days-skill -g -a codex -a cursor
+npx skills add wprzechrzta/last30days-skill -g -a codex
+npx skills add wprzechrzta/last30days-skill -g -a cursor
+npx skills add wprzechrzta/last30days-skill -g -a gemini-cli
+npx skills add wprzechrzta/last30days-skill -g -a codex -a cursor
 ```
 
 Обновить позже:
@@ -250,7 +250,7 @@ npx skills update -g
 
 ### DeepSeek Harness
 
-[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) загружает скиллы из `~/.agents/skills` (или из `$DSH_AGENTS_HOME/skills`, если переменная задана). Именно туда глобальная установка `npx skills add mvanhorn/last30days-skill -g` выше кладёт last30days, поэтому DSH подхватит скилл без дополнительной настройки. После установки перезапустите DSH.
+[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) загружает скиллы из `~/.agents/skills` (или из `$DSH_AGENTS_HOME/skills`, если переменная задана). Именно туда глобальная установка `npx skills add wprzechrzta/last30days-skill -g` выше кладёт last30days, поэтому DSH подхватит скилл без дополнительной настройки. После установки перезапустите DSH.
 
 ### claude.ai (в браузере)
 
@@ -293,7 +293,7 @@ clawhub install last30days-official
 ### Вручную (для разработчиков)
 
 ```bash
-git clone https://github.com/mvanhorn/last30days-skill.git
+git clone https://github.com/wprzechrzta/last30days-skill.git
 ln -s "$(pwd)/last30days-skill/skills/last30days" ~/.claude/skills/last30days
 ```
 

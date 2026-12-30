@@ -1079,7 +1079,7 @@ command documented in the README remains the broadest cross-host path.
 so xAI's Grok Build CLI (`grok`) can install last30days as a native plugin. Grok also reads the
 Claude Code manifests for compatibility; the native pair is the first-class lane. The Grok
 marketplace catalog uses a bare Git URL source (no commit pin) so `grok plugin marketplace add
-mvanhorn/last30days-skill` tracks HEAD — the same pattern as the Codex catalog. `npx skills add`
+wprzechrzta/last30days-skill` tracks HEAD — the same pattern as the Codex catalog. `npx skills add`
 remains a valid cross-host fallback.
 
 ### 1. Trusted per-client `.claude/last30days.env`
@@ -1164,7 +1164,7 @@ Browser sessions are not read on this host, and no login window is opened; `setu
 
 ### DeepSeek Harness
 
-[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) discovers skills through its `dsh-skill-filesystem` provider, which scans `~/.agents/skills` (`$DSH_AGENTS_HOME/skills` when `DSH_AGENTS_HOME` is set) along with `~/.dsh/skills` and the project's `.agents/skills` and `.dsh/skills`. The global `npx skills add mvanhorn/last30days-skill -g` install already writes to `~/.agents/skills/last30days`, so no DSH-specific install step exists. If you keep skills under a custom agents root, set `DSH_AGENTS_HOME` to the same directory `npx skills` installs into. Restart DSH after installing or updating so the catalog refreshes. DSH's question tool is `ask_user_question`, not `AskUserQuestion`, so first-run onboarding takes the Non-Modal Prose Flow.
+[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) discovers skills through its `dsh-skill-filesystem` provider, which scans `~/.agents/skills` (`$DSH_AGENTS_HOME/skills` when `DSH_AGENTS_HOME` is set) along with `~/.dsh/skills` and the project's `.agents/skills` and `.dsh/skills`. The global `npx skills add wprzechrzta/last30days-skill -g` install already writes to `~/.agents/skills/last30days`, so no DSH-specific install step exists. If you keep skills under a custom agents root, set `DSH_AGENTS_HOME` to the same directory `npx skills` installs into. Restart DSH after installing or updating so the catalog refreshes. DSH's question tool is `ask_user_question`, not `AskUserQuestion`, so first-run onboarding takes the Non-Modal Prose Flow.
 
 ### ChatGPT Work
 
